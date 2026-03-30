@@ -1,0 +1,49 @@
+/* 
+Image Effect: 
+The image uses a smooth scale (zoom-in) transition when hovered.
+
+Button Effect: 
+The button uses a color change and slight upward movement animation on hover.
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 40px;
+}
+
+/* Image effect */
+.image-container img {
+    width: 300px;
+    transition: transform 0.4s ease;
+}
+
+.image-container img:hover {
+    transform: scale(1.1);
+}
+
+/* Button effect */
+.animated-btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.animated-btn:hover {
+    background-color: #555;
+    transform: translateY(-5px);
+}
+
+/* Link hover color requirement */
+a:hover {
+    color: #FFA500;
+}
+
+/* Footer styling */
+footer {
+    margin-top: 50px;
+}
